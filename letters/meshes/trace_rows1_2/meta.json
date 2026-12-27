@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "trace_rows1_2",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   3812.84423828125,
+   3234.903564453125,
+   13013.9326171875
+  ],
+  [
+   4970.25439453125,
+   3792.662109375,
+   13885.970703125
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "later trace of rows 1 and 2 that follows a dent under mark 1.1"
+}

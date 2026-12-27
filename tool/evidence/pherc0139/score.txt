@@ -1,0 +1,11 @@
+average precision / known ink found at 80 % right
+
+PHerc0139, sheet w040 (20250831000000), which argus-v3 and reader-v4 were trained on: 1521 x 1921 pixels, share of ink 0.13, known ink moved by (-6, -10)
+                                    argus-v3       reader-v4       reader-v5       all three
+Published volume                 0.791 / 0.63     0.727 / 0.54     0.724 / 0.45     0.802 / 0.64
+Organisers' rebuilt volume       0.809 / 0.67     0.750 / 0.54     0.733 / 0.55     0.821 / 0.69
+
+PHerc0139, sheet w047 (20260206000001), on no training list we know of: 1521 x 1921 pixels, share of ink 0.20, known ink moved by (-4, -4)
+                                    argus-v3       reader-v4       reader-v5       all three
+Published volume                 0.871 / 0.77     0.782 / 0.58     0.834 / 0.71     0.870 / 0.77
+Organisers' rebuilt volume       0.927 / 0.91     0.843 / 0.75     0.906 / 0.86     0.930 / 0.91

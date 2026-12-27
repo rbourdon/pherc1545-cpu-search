@@ -1,0 +1,2426 @@
+{
+ "1.1": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "two_or_more": 6,
+   "n": 7,
+   "names": "Τ",
+   "names_k": 6,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_C",
+    "trace_first",
+    "trace_main"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 4,
+   "names": "Υ",
+   "names_k": 3,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_first",
+    "trace_main",
+    "trace_rows1_2"
+   ]
+  }
+ },
+ "1.2": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 4,
+   "names": "Η",
+   "names_k": 4,
+   "raw": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_C",
+    "trace_first",
+    "trace_main"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    3
+   ],
+   "two_or_more": 6,
+   "n": 6,
+   "names": "Η",
+   "names_k": 6,
+   "raw": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_C",
+    "trace_first",
+    "trace_main",
+    "trace_top"
+   ]
+  }
+ },
+ "1.3": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 4,
+   "names": "ΚΧ",
+   "names_k": 3,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_C",
+    "trace_first",
+    "trace_main"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 5,
+   "n": 7,
+   "names": "Κ",
+   "names_k": 5,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_C",
+    "trace_first",
+    "trace_main",
+    "trace_top"
+   ]
+  }
+ },
+ "1.4": {
+  "rebuilt": {
+   "ink": [
+    1,
+    3,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 4,
+   "names": "ΑΛ",
+   "names_k": 3,
+   "raw": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_first",
+    "trace_main"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    2,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 3,
+   "names": "ΙΝ",
+   "names_k": 2,
+   "raw": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_first",
+    "trace_main"
+   ]
+  }
+ },
+ "1.A": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "ΠΤ",
+   "names_k": 3,
+   "raw": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_far_left_2",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΓΤ",
+   "names_k": 1,
+   "raw": [
+    [
+     3,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_far_left"
+   ]
+  }
+ },
+ "1.B": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "ΕΛ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_far_left_2",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    0
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "",
+   "names_k": 0,
+   "raw": [
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_far_left"
+   ]
+  }
+ },
+ "1.C": {
+  "rebuilt": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΛΥ",
+   "names_k": 1,
+   "raw": [
+    [
+     0,
+     2
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    0
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "",
+   "names_k": 0,
+   "raw": [
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_far_left"
+   ]
+  }
+ },
+ "1.D": {
+  "rebuilt": {
+   "ink": [
+    2
+   ],
+   "two_or_more": 1,
+   "n": 1,
+   "names": "ΜΝ",
+   "names_k": 1,
+   "raw": [
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "2.1": {
+  "rebuilt": {
+   "ink": [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 6,
+   "names": "Τ",
+   "names_k": 5,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    3
+   ],
+   "two_or_more": 4,
+   "n": 6,
+   "names": "Ζ",
+   "names_k": 5,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_A",
+    "trace_B",
+    "trace_first",
+    "trace_wide"
+   ]
+  }
+ },
+ "2.2": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "Ι",
+   "names_k": 3,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Ν",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  }
+ },
+ "2.3": {
+  "rebuilt": {
+   "ink": [
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 5,
+   "names": "Η",
+   "names_k": 4,
+   "raw": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Υ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  }
+ },
+ "2.4": {
+  "rebuilt": {
+   "ink": [
+    3,
+    3,
+    3
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "Ο",
+   "names_k": 3,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 6,
+   "names": "ΝΥ",
+   "names_k": 4,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_B",
+    "trace_first",
+    "trace_wide"
+   ]
+  }
+ },
+ "2.5": {
+  "rebuilt": {
+   "ink": [
+    3,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Ι",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 4,
+   "names": "Ν",
+   "names_k": 4,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "2.6": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΓΙΥ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     2
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A"
+   ]
+  }
+ },
+ "2.7": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 2,
+   "names": "ΕΖΞΤΥ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "Υ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "2.8": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    0,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "CΛΥΩ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_B"
+   ]
+  }
+ },
+ "3.1": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 2,
+   "names": "ΑΔ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 4,
+   "names": "Υ",
+   "names_k": 4,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "3.2": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 4,
+   "names": "CΗΚΧ",
+   "names_k": 1,
+   "raw": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_A",
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "3.3": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    1,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "ΤΥ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "4.1": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    1,
+    0,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "Κ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_wide"
+   ]
+  }
+ },
+ "4.2": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Ρ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "4.3": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "two_or_more": 2,
+   "n": 4,
+   "names": "ΗΚ",
+   "names_k": 4,
+   "raw": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_B",
+    "trace_first",
+    "trace_row4"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "two_or_more": 2,
+   "n": 4,
+   "names": "Η",
+   "names_k": 4,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_B",
+    "trace_first",
+    "trace_row4"
+   ]
+  }
+ },
+ "4.4": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 3,
+   "names": "ΟΥΩ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_B",
+    "trace_first"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "5.1": {
+  "rebuilt": {
+   "ink": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 4,
+   "names": "CΟ",
+   "names_k": 4,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_down",
+    "trace_mid",
+    "trace_row5"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2,
+    3
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "CΟ",
+   "names_k": 3,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_down",
+    "trace_mid"
+   ]
+  }
+ },
+ "5.2": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 2,
+   "names": "ΓΤ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_down"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "5.3": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    2
+   ],
+   "two_or_more": 6,
+   "n": 6,
+   "names": "ΓΤ",
+   "names_k": 6,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "trace_down",
+    "trace_row5",
+    "trace_wide_low"
+   ]
+  },
+  "published": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΓΤ",
+   "names_k": 1,
+   "raw": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_down"
+   ]
+  }
+ },
+ "6.1": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 2,
+   "names": "ΑΛ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "trace_row6"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "6.2": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "two_or_more": 8,
+   "n": 9,
+   "names": "Ο",
+   "names_k": 8,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "fitted_row6",
+    "trace_row6"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "two_or_more": 6,
+   "n": 10,
+   "names": "Ο",
+   "names_k": 9,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "fitted_row6",
+    "trace_row6"
+   ]
+  }
+ },
+ "false next sheet": {
+  "rebuilt": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΑΟ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "fitted_next_sheet"
+   ]
+  },
+  "published": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "ΑΟ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "fitted_next_sheet"
+   ]
+  }
+ },
+ "count_rebuilt": {
+  "counted": [
+   "1.2",
+   "1.3",
+   "1.4",
+   "2.1",
+   "2.3",
+   "2.4",
+   "5.1"
+  ],
+  "clear": [
+   "1.2",
+   "1.4",
+   "2.4",
+   "5.1"
+  ]
+ },
+ "count_published": {
+  "counted": [
+   "1.2",
+   "1.4",
+   "2.1",
+   "2.3",
+   "5.1"
+  ],
+  "clear": [
+   "1.2",
+   "1.4",
+   "2.1",
+   "5.1"
+  ]
+ },
+ "low -1.1": {
+  "rebuilt": {
+   "ink": [
+    3,
+    3
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "ΗΝ",
+   "names_k": 2,
+   "raw": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_fitted_1",
+    "lower_fitted_2"
+   ]
+  },
+  "published": {
+   "ink": [
+    3,
+    3,
+    3
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "ΗΝ",
+   "names_k": 3,
+   "raw": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_fitted_1",
+    "lower_fitted_2"
+   ]
+  }
+ },
+ "low 0.1": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [
+    1
+   ],
+   "two_or_more": 0,
+   "n": 1,
+   "names": "CΟ",
+   "names_k": 1,
+   "raw": [
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_m1s"
+   ]
+  }
+ },
+ "low 1.1": {
+  "rebuilt": {
+   "ink": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "two_or_more": 5,
+   "n": 5,
+   "names": "Τ",
+   "names_k": 5,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_line1_L3",
+    "lower_line1_U1"
+   ]
+  },
+  "published": {
+   "ink": [
+    3,
+    2,
+    3
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "Τ",
+   "names_k": 3,
+   "raw": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_line1_L3",
+    "lower_line1_U1"
+   ]
+  }
+ },
+ "low 1.2": {
+  "rebuilt": {
+   "ink": [
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "ΙΥ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_line1_L3",
+    "lower_line1_U1"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2,
+    2
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "Ι",
+   "names_k": 3,
+   "raw": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_line1_L3",
+    "lower_line1_U1"
+   ]
+  }
+ },
+ "low 1.3": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "low 2.1": {
+  "rebuilt": {
+   "ink": [
+    3,
+    1,
+    3
+   ],
+   "two_or_more": 2,
+   "n": 3,
+   "names": "CΕ",
+   "names_k": 3,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_B",
+    "lower_R2"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "two_or_more": 3,
+   "n": 4,
+   "names": "C",
+   "names_k": 4,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_B",
+    "lower_R2"
+   ]
+  }
+ },
+ "low 2.2": {
+  "rebuilt": {
+   "ink": [
+    3,
+    2,
+    3
+   ],
+   "two_or_more": 3,
+   "n": 3,
+   "names": "ΠΤ",
+   "names_k": 3,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_M1trace",
+    "lower_R2"
+   ]
+  },
+  "published": {
+   "ink": [
+    3,
+    3,
+    3,
+    2,
+    3,
+    2
+   ],
+   "two_or_more": 6,
+   "n": 6,
+   "names": "Τ",
+   "names_k": 6,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_M1trace",
+    "lower_R2"
+   ]
+  }
+ },
+ "low 2.3": {
+  "rebuilt": {
+   "ink": [
+    2,
+    0
+   ],
+   "two_or_more": 1,
+   "n": 2,
+   "names": "ΑΝ",
+   "names_k": 1,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_M1trace",
+    "lower_R2"
+   ]
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "low 3.0": {
+  "rebuilt": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  },
+  "published": {
+   "ink": [],
+   "two_or_more": 0,
+   "n": 0,
+   "names": "",
+   "names_k": 0,
+   "raw": [],
+   "clear": false,
+   "surfaces": []
+  }
+ },
+ "low 3.1": {
+  "rebuilt": {
+   "ink": [
+    2,
+    1
+   ],
+   "two_or_more": 1,
+   "n": 2,
+   "names": "Τ",
+   "names_k": 2,
+   "raw": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_B",
+    "lower_T3own"
+   ]
+  },
+  "published": {
+   "ink": [
+    2,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Ρ",
+   "names_k": 2,
+   "raw": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_B",
+    "lower_T3own"
+   ]
+  }
+ },
+ "low 3.2": {
+  "rebuilt": {
+   "ink": [
+    3,
+    2
+   ],
+   "two_or_more": 2,
+   "n": 2,
+   "names": "Κ",
+   "names_k": 2,
+   "raw": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_B",
+    "lower_R2"
+   ]
+  },
+  "published": {
+   "ink": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "two_or_more": 4,
+   "n": 4,
+   "names": "Κ",
+   "names_k": 4,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "clear": true,
+   "surfaces": [
+    "lower_B",
+    "lower_R2"
+   ]
+  }
+ },
+ "false low 2": {
+  "rebuilt": {
+   "ink": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "two_or_more": 0,
+   "n": 5,
+   "names": "Α",
+   "names_k": 3,
+   "raw": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_R2"
+   ]
+  },
+  "published": {
+   "ink": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "two_or_more": 0,
+   "n": 7,
+   "names": "",
+   "names_k": 0,
+   "raw": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "clear": false,
+   "surfaces": [
+    "lower_R2"
+   ]
+  }
+ },
+ "count_lower_rebuilt": {
+  "counted": [
+   "low -1.1",
+   "low 1.1",
+   "low 2.1",
+   "low 2.2",
+   "low 3.2"
+  ],
+  "clear": [
+   "low -1.1",
+   "low 1.1",
+   "low 2.1",
+   "low 2.2",
+   "low 3.2"
+  ]
+ },
+ "count_lower_published": {
+  "counted": [
+   "low -1.1",
+   "low 1.1",
+   "low 2.1",
+   "low 2.2",
+   "low 3.1",
+   "low 3.2"
+  ],
+  "clear": [
+   "low -1.1",
+   "low 1.1",
+   "low 2.2",
+   "low 3.2"
+  ]
+ },
+ "sets_page": [
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  106,
+  108,
+  172,
+  174,
+  175,
+  176,
+  179,
+  180,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  195,
+  197,
+  198,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  228,
+  229,
+  240,
+  241
+ ]
+}

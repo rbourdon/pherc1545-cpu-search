@@ -1,0 +1,14 @@
+{
+ "what": "The two false shapes 6.1 and 6.2 of PHerc1545, reconstructed again from the public X-ray frames, only at the points of these layers",
+ "made_with": "tool/ (rebuild tool of this entry)",
+ "mesh": "meshes/trace_row6",
+ "row0": 184,
+ "col0": 48,
+ "pixels_per_node": 8,
+ "layers": 17,
+ "middle_layer": 8,
+ "layer_step_voxels": 1,
+ "low_index": "in",
+ "voxel_um": 9.362,
+ "licence": "CC BY-NC 4.0, derived from the PHerc1545 data of the Vesuvius Challenge"
+}

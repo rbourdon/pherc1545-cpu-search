@@ -1,0 +1,41 @@
+{
+ "tile": "PHerc1545_x2752_z17792",
+ "scroll": "PHerc1545",
+ "levels": 317,
+ "read": 317,
+ "layer_cm2": 782,
+ "papyrus_cm2": 313,
+ "hits": 99,
+ "hits_per_100_levels": 31.2,
+ "other_way": 0.001,
+ "rows": [
+  {
+   "marks": 3,
+   "face": "larger",
+   "level": 105,
+   "z": [
+    18661,
+    18844
+   ],
+   "along": [
+    3563,
+    3650,
+    3826
+   ]
+  },
+  {
+   "marks": 3,
+   "face": "larger",
+   "level": 147,
+   "z": [
+    18863,
+    19118
+   ],
+   "along": [
+    3064,
+    4467,
+    4552
+   ]
+  }
+ ]
+}

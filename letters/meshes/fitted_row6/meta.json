@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "fitted_row6",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4520.0,
+   3835.70751953125,
+   15033.0
+  ],
+  [
+   5059.4814453125,
+   4103.05908203125,
+   15605.8984375
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "smooth surface fitted through three fresh traces, false shape 6.2"
+}

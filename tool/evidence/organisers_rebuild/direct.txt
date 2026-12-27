@@ -1,0 +1,13 @@
+The organisers' vc_tomography_composite --projections --device cpu (theirs_direct.py), 32 slices, 21 layers, 1.10 million points,
+4 cores of an Intel Xeon at 2.1 GHz, 15 GB of memory:
+  --chunk 64, 8 and 1: stopped by the system for lack of memory
+  with 12 GB of swap added:
+  --chunk 1 --no_prefetch: 390 s for the first slice, then stopped by us
+  --chunk 16: 1242 s for the 32 slices, 13.9 GB of memory and up to 9 GB of swap in use
+
+This tool:
+  rebuild_sheet.py --z 8529.4 8560.4, the same strip (1.25 million points), published layers and grey scale included: 101 s, 1.3 GB of memory at most, 5.5 GB read
+  same_points.py, exactly the same points:
+  1.10 million points in 92 s on 4 cores
+  correlation, after taking out brightness changes wider than 20 pixels: 0.991
+  contrast, theirs over ours: 1.001

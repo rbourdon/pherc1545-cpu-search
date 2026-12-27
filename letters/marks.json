@@ -1,0 +1,507 @@
+{
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "note": "place = x0, x1, z0, z1 in voxels. Rows are numbered from the top, marks from left to right. Marks 1.A to 1.D are the left end of row 1.",
+ "marks": [
+  {
+   "id": "1.1",
+   "place": [
+    3906,
+    4110,
+    13154,
+    13432
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "the back shows: 29 % and 31 % of the front on a surface fitted through ten fresh traces (limit 25 %); one reader of seven gave it 1 on rebuilt layers"
+  },
+  {
+   "id": "1.2",
+   "place": [
+    4137,
+    4375,
+    13071,
+    13357
+   ],
+   "rebuilt": "counted",
+   "published": "counted",
+   "why": "weak point: none found; its right foot runs into 1.3"
+  },
+  {
+   "id": "1.3",
+   "place": [
+    4383,
+    4637,
+    13140,
+    13356
+   ],
+   "rebuilt": "counted",
+   "published": "out",
+   "why": "published scan: the two deciding readers share no letter name (rule 3); weak point: its lower stroke touches 1.2"
+  },
+  {
+   "id": "1.4",
+   "place": [
+    4652,
+    4795,
+    13124,
+    13388
+   ],
+   "rebuilt": "counted",
+   "published": "counted",
+   "why": "weak point: its right arm runs along the torn edge and shows no cracks; other names on the published scan"
+  },
+  {
+   "id": "1.A",
+   "place": [
+    2712,
+    3056,
+    13180,
+    13500
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "the back shows: 38 % of the front (limit 25 %)",
+   "surface": "trace_first"
+  },
+  {
+   "id": "1.B",
+   "place": [
+    3072,
+    3312,
+    13020,
+    13396
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 1, 1), although the ink is cracked",
+   "surface": "trace_first"
+  },
+  {
+   "id": "1.C",
+   "place": [
+    3336,
+    3552,
+    13212,
+    13396
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "damage: raw layers 0 cracks, 2 damage; ink 1",
+   "surface": "trace_first"
+  },
+  {
+   "id": "1.D",
+   "place": [
+    3600,
+    3904,
+    13188,
+    13428
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "left part of 1.1 and spots beside it; one surface only, never shown again",
+   "surface": "trace_first"
+  },
+  {
+   "id": "2.1",
+   "place": [
+    3852,
+    4078,
+    13532,
+    13785
+   ],
+   "rebuilt": "counted",
+   "published": "counted",
+   "why": "weak point: argus-v3 draws two level bars that hardly join; no better than 6.2 on rebuilt layers"
+  },
+  {
+   "id": "2.2",
+   "place": [
+    4119,
+    4210,
+    13507,
+    13795
+   ],
+   "rebuilt": "passes, not counted",
+   "published": "passes, not counted",
+   "why": "passes the seven rules on both scans, but a lone upright is not counted as a letter"
+  },
+  {
+   "id": "2.3",
+   "place": [
+    4236,
+    4454,
+    13511,
+    13791
+   ],
+   "rebuilt": "counted",
+   "published": "counted",
+   "why": "weak point: few cracks, drawn in pieces, other names on the published scan; no better than 6.2 on either scan"
+  },
+  {
+   "id": "2.4",
+   "place": [
+    4440,
+    4699,
+    13546,
+    13753
+   ],
+   "rebuilt": "counted",
+   "published": "out",
+   "why": "published scan: one deciding reader of two gave it 1 (rule 3); weak point: reader-v4 draws two slanting strokes and no ring"
+  },
+  {
+   "id": "2.5",
+   "place": [
+    4720,
+    4832,
+    13500,
+    13748
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "the back shows: 30 % of the front on the first surface (limit 25 %)"
+  },
+  {
+   "id": "2.6",
+   "place": [
+    4854,
+    4993,
+    13573,
+    13741
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "ink 1, raw layers damage 2 (one surface)"
+  },
+  {
+   "id": "2.7",
+   "place": [
+    4928,
+    5152,
+    13540,
+    13852
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 1); a torn edge runs along its left half"
+  },
+  {
+   "id": "2.8",
+   "place": [
+    4842,
+    5215,
+    13732,
+    13976
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (0, 1, 1)"
+  },
+  {
+   "id": "3.1",
+   "place": [
+    4136,
+    4304,
+    13940,
+    14172
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1 from all six)"
+  },
+  {
+   "id": "3.2",
+   "place": [
+    4600,
+    4946,
+    13937,
+    14213
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (0, 0, 1, 1); the back shows 27 to 39 % on two surfaces"
+  },
+  {
+   "id": "3.3",
+   "place": [
+    4994,
+    5318,
+    13949,
+    14192
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 1, 1; its left bar 0, 0)"
+  },
+  {
+   "id": "4.1",
+   "place": [
+    4639,
+    4821,
+    14290,
+    14588
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 0, 1)"
+  },
+  {
+   "id": "4.2",
+   "place": [
+    4848,
+    5040,
+    14324,
+    14588
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "the back shows in the third ink reader: 57 %"
+  },
+  {
+   "id": "4.3",
+   "place": [
+    5072,
+    5361,
+    14318,
+    14561
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "ink 2 and 2 on surfaces that slip onto the sheet behind; on the surface that stays on the sheet ink 1 and 1, although the ink is cracked"
+  },
+  {
+   "id": "4.4",
+   "place": [
+    5328,
+    5538,
+    14400,
+    14596
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 1, 1)"
+  },
+  {
+   "id": "5.1",
+   "place": [
+    4457,
+    4711,
+    14787,
+    14971
+   ],
+   "rebuilt": "counted",
+   "published": "counted",
+   "why": "weak point: a dark spot shows from behind at its lower left, and the left half of its lower bar is a split without cracks"
+  },
+  {
+   "id": "5.2",
+   "place": [
+    4679,
+    4900,
+    14748,
+    14890
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no reader sees a letter (1, 1)"
+  },
+  {
+   "id": "5.3",
+   "place": [
+    4950,
+    5102,
+    14762,
+    15005
+   ],
+   "rebuilt": "out",
+   "published": "out",
+   "why": "no better than the false shape 6.2 in the same sets (rebuilt); published scan: ink 1"
+  }
+ ],
+ "false_shapes": [
+  {
+   "id": "6.1",
+   "place": [
+    4516,
+    4660,
+    15251,
+    15449
+   ],
+   "why": "split in the papyrus, named so from the raw layers before any blind reader saw it",
+   "surface": "trace_row6"
+  },
+  {
+   "id": "6.2",
+   "place": [
+    4683,
+    4864,
+    15276,
+    15451
+   ],
+   "why": "split in the papyrus, named so from the raw layers before any blind reader saw it",
+   "surface": "trace_row6"
+  },
+  {
+   "id": "next sheet",
+   "place": [
+    4376,
+    4817,
+    14374,
+    14598
+   ],
+   "why": "the back of the next sheet, x and z on that sheet",
+   "surface": "fitted_next_sheet"
+  }
+ ],
+ "lower_sheet": {
+  "note": "Lower sheet of the four-line page, x 4900 to 5765, z 13380 to 15350. Lines -1 to 3 from the top; places along x only, the lines run aslant.",
+  "marks": [
+   {
+    "id": "low -1.1",
+    "place": [
+     4930,
+     5210,
+     13380,
+     13640
+    ],
+    "rebuilt": "counted",
+    "published": "counted",
+    "why": "read on two fitted surfaces; answers given on two surfaces that lie off the sheet are void"
+   },
+   {
+    "id": "low 0.1",
+    "place": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "rebuilt": "out",
+    "published": "out",
+    "why": "ink 1; the back shows 60 % of the front"
+   },
+   {
+    "id": "low 1.1",
+    "place": [
+     4908,
+     5192,
+     null,
+     null
+    ],
+    "rebuilt": "counted",
+    "published": "counted",
+    "why": ""
+   },
+   {
+    "id": "low 1.2",
+    "place": [
+     5184,
+     5331,
+     null,
+     null
+    ],
+    "rebuilt": "passes, not counted",
+    "published": "out",
+    "why": "a lone upright; published scan: the back shows 27 % on the second surface"
+   },
+   {
+    "id": "low 1.3",
+    "place": [
+     5333,
+     5795,
+     null,
+     null
+    ],
+    "rebuilt": "void",
+    "published": "void",
+    "why": "its long stroke lies on a loose ply off this sheet"
+   },
+   {
+    "id": "low 2.1",
+    "place": [
+     5204,
+     5383,
+     null,
+     null
+    ],
+    "rebuilt": "counted",
+    "published": "counted",
+    "why": "published scan: no better than the false shape 6.2"
+   },
+   {
+    "id": "low 2.2",
+    "place": [
+     5393,
+     5765,
+     null,
+     null
+    ],
+    "rebuilt": "counted",
+    "published": "counted",
+    "why": ""
+   },
+   {
+    "id": "low 2.3",
+    "place": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "rebuilt": "out",
+    "published": "not read",
+    "why": "ink 2 and 0"
+   },
+   {
+    "id": "low 3.0",
+    "place": [
+     null,
+     4800,
+     null,
+     null
+    ],
+    "rebuilt": "void",
+    "published": "void",
+    "why": "off this sheet"
+   },
+   {
+    "id": "low 3.1",
+    "place": [
+     4800,
+     4970,
+     null,
+     null
+    ],
+    "rebuilt": "out",
+    "published": "counted",
+    "why": "rebuilt: one reader of two gave it 1; published scan: no better than the false shape 6.2"
+   },
+   {
+    "id": "low 3.2",
+    "place": [
+     5122,
+     5424,
+     null,
+     null
+    ],
+    "rebuilt": "counted",
+    "published": "counted",
+    "why": ""
+   },
+   {
+    "id": "false low 2",
+    "place": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "rebuilt": "false shape",
+    "published": "false shape",
+    "why": "rest of line 2, turned down before"
+   }
+  ]
+ }
+}

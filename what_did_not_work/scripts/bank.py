@@ -1,0 +1,3 @@
+import cv2,numpy as np,sys
+for s in ('20250919124917','20250510172639','20250919135433','20250919135915','20250511200236','20250510172804','20250919125605','20250919124722','20250919123506'):
+    a=cv2.imread(f'/tmp/ltr/{s}_argus.jpg',0).astype('f4')/255; sh=cv2.resize(cv2.imread(f'/tmp/ltr/{s}_sharp.jpg',0),(a.shape[1],a.shape[0]),interpolation=cv2.INTER_AREA); ok=cv2.erode((sh>8).astype('u1'),np.ones((9,9)))>0; f=np.percentile(a[ok],2); print(s,a.shape,'floor',f.round(3),'top',np.percentile(a[ok],99.8).round(3),ok.mean().round(2)); b=np.clip((a-f)/(1-f),0,1); b[~ok]=-1; np.save(f'/tmp/ltr/m/bank_{s}.npy',b.astype('f4'))

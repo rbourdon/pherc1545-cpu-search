@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "trace_top",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   3710.814208984375,
+   3255.7822265625,
+   13003.658203125
+  ],
+  [
+   5384.7236328125,
+   3876.708740234375,
+   14738.3056640625
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "separate trace, row 1, later replaced"
+}

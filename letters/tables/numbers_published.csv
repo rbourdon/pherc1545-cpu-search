@@ -1,0 +1,25 @@
+mark,status_published,status_rebuilt,argus-v3_front_mm2,argus-v3_back_percent,reader-v4_front_mm2,reader-v4_back_percent
+1.1,out,out,2.20,14,1.37,1
+1.2,counted,counted,4.64,0,3.61,0
+1.3,out,counted,3.99,0,3.13,0
+1.4,counted,counted,2.40,0,1.10,0
+1.C,out,out,0.20,0,0.00,
+1.D,out,out,2.06,0,0.31,0
+2.1,counted,counted,3.83,0,2.00,0
+2.2,"passes, not counted","passes, not counted",2.27,18,1.46,0
+2.3,counted,counted,3.78,0,1.62,0
+2.4,out,counted,2.56,0,1.33,0
+2.5,out,out,2.35,15,1.78,2
+2.6,out,out,0.78,0,0.27,0
+2.7,out,out,4.54,6,1.78,1
+2.8,out,out,4.39,7,1.67,1
+3.1,out,out,1.13,0,0.00,
+3.2,out,out,3.82,34,0.92,22
+3.3,out,out,2.82,7,0.82,0
+4.1,out,out,2.26,10,0.07,
+4.2,out,out,0.55,0,0.00,
+4.3,out,out,4.50,4,2.92,2
+4.4,out,out,1.15,11,0.47,4
+5.1,counted,counted,3.78,17,1.18,4
+5.2,out,out,1.69,20,0.57,0
+5.3,out,out,1.35,0,0.36,0

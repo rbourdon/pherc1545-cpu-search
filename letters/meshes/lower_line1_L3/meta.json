@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "lower_line1_L3",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4842.78759765625,
+   3855.490234375,
+   14034.1337890625
+  ],
+  [
+   6068.080078125,
+   4122.81396484375,
+   14643.8232421875
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "lower sheet of the four-line page",
+ "note": "line 1, second surface"
+}

@@ -1,0 +1,144 @@
+x,y,z,level,face,core_mm2,width_mm,height_mm,levels_held,other_face_share,crack_percentile,on_papyrus,in_row,verdict
+3477,5033,14454,396,smaller,1.92,1.8,2.4,4,0.4,2,1.0,1,"no plates, no clear damage, alone: dropped"
+3007,4891,14576,396,smaller,1.75,1.5,1.9,4,0.87,28,1.0,1,residue (bright cracked plates or bubbles)
+3964,5376,15244,419,smaller,1.64,1.4,1.5,3,0.33,52,1.0,1,"no plates, no clear damage, alone: dropped"
+3698,5039,14348,394,smaller,1.57,2.2,2.4,3,0.22,86,1.0,1,residue (bright cracked plates or bubbles)
+3172,5135,14994,420,smaller,1.32,0.9,2.1,3,0.55,70,1.0,1,"seen on raw layers, nothing"
+3327,5220,15227,420,smaller,1.21,1.8,1.4,2,0.4,68,1.0,1,residue (bright cracked plates or bubbles)
+4173,4381,15021,248,smaller,5.81,4.1,3.8,10,0.3,15,1.0,0,residue (bright cracked plates or bubbles)
+4086,4277,14784,244,smaller,5.49,2.7,5.1,10,0.37,46,1.0,0,residue (bright cracked plates or bubbles)
+4313,5046,15464,367,smaller,4.87,4.2,4.5,7,0.33,88,1.0,0,residue (bright cracked plates or bubbles)
+3997,5552,14886,460,larger,4.05,4.1,2.9,2,0.41,5,1.0,0,"seen on raw layers, nothing"
+4540,4498,15163,244,larger,3.83,2.7,2.1,2,0.31,69,1.0,0,"seen on raw layers, nothing"
+4499,4551,15061,256,smaller,3.8,3.5,2.2,2,0.22,43,1.0,0,"KNOWN: best page, lower row"
+3759,4295,14793,260,smaller,3.49,3.2,2.3,6,0.31,100,1.0,0,residue (bright cracked plates or bubbles)
+4513,3962,15215,150,smaller,3.27,3.2,1.9,2,0.23,66,1.0,0,KNOWN: rows page
+3337,5264,14854,433,smaller,3.16,2.7,2.0,4,0.57,96,1.0,0,"seen on raw layers, nothing"
+4578,5162,15407,385,larger,3.02,1.6,2.7,3,0.31,100,1.0,0,residue (bright cracked plates or bubbles)
+3870,4910,14306,364,smaller,3.01,3.1,2.0,7,0.48,98,1.0,0,residue (bright cracked plates or bubbles)
+4509,4099,14665,206,smaller,2.85,3.0,2.1,2,0.21,17,1.0,0,holes in an open weave
+4427,5067,14833,374,smaller,2.81,2.2,2.2,9,0.3,18,1.0,0,"seen on raw layers, nothing"
+2864,3237,15103,103,larger,2.76,1.8,3.0,2,0.9,100,1.0,0,"rim, crushed papyrus"
+4056,4426,14946,266,smaller,2.72,1.7,2.9,7,0.23,73,1.0,0,residue: bright smooth layer behind the known row
+4031,4913,14352,367,smaller,2.72,1.8,2.8,7,0.5,100,1.0,0,residue (bright cracked plates or bubbles)
+4431,4368,15344,219,smaller,2.69,4.1,1.6,2,0.53,70,1.0,0,"stands alone; no damage seen, no crackle seen; not a candidate without a neighbour"
+3403,5390,15365,440,smaller,2.62,1.7,2.9,2,0.39,94,1.0,0,"seen on raw layers, nothing"
+4065,4751,14707,320,smaller,2.6,3.3,1.4,3,0.37,100,1.0,0,residue (bright cracked plates or bubbles)
+3277,5069,14537,409,smaller,2.59,2.5,1.5,6,0.23,91,1.0,0,"seen on raw layers, nothing"
+3454,5587,14820,482,larger,2.57,1.6,2.3,4,0.89,55,1.0,0,outside the papyrus
+4513,4114,15158,179,smaller,2.55,1.7,3.0,3,0.43,89,1.0,0,KNOWN: lump beside the rows page (N1)
+4460,5202,15299,392,smaller,2.42,3.3,1.7,2,0.38,94,1.0,0,residue (bright cracked plates or bubbles)
+4542,4029,15032,173,smaller,2.41,2.8,2.3,3,0.25,4,1.0,0,KNOWN: rows page
+4530,4362,15509,220,smaller,2.37,2.7,1.5,2,0.67,75,1.0,0,"no plates, no clear damage, alone: dropped"
+4167,5226,15333,393,larger,2.37,2.5,2.4,3,0.32,92,1.0,0,"stands alone; no damage seen, no crackle seen; not a candidate without a neighbour"
+4236,4105,14685,212,smaller,2.34,1.2,3.6,2,-1.0,25,1.0,0,residue (bright cracked plates or bubbles)
+4589,4580,15234,254,smaller,2.31,1.5,2.6,2,0.45,6,1.0,0,KNOWN: mark at z 15240
+3892,3887,14998,169,smaller,2.3,3.0,1.6,2,-1.0,20,1.0,0,"no plates, no clear damage, alone: dropped"
+4337,4009,14841,182,smaller,2.23,1.8,1.8,3,0.19,86,1.0,0,"stands alone; no damage seen, no crackle seen; not a candidate without a neighbour"
+4540,4042,15371,155,smaller,2.2,2.9,1.6,7,0.22,75,1.0,0,KNOWN: rows page
+4396,4412,14783,250,smaller,2.2,1.8,2.8,10,0.27,66,1.0,0,"seen on raw layers, nothing"
+3234,5010,14405,407,smaller,2.19,1.6,2.0,6,0.33,96,1.0,0,residue (bright cracked plates or bubbles)
+4534,3809,14859,151,smaller,2.17,2.7,1.3,4,0.2,68,1.0,0,"seen on raw layers, nothing"
+2876,3238,15100,103,smaller,2.15,1.3,2.2,3,0.95,100,1.0,0,"rim, crushed papyrus"
+4326,4621,14266,317,larger,2.15,2.7,1.1,4,0.22,9,1.0,0,"seen on raw layers, nothing"
+4048,4215,14593,241,smaller,2.14,2.9,2.0,10,0.58,68,1.0,0,"no plates, no clear damage, alone: dropped"
+4270,4455,15280,244,larger,2.11,1.8,2.0,3,0.51,98,1.0,0,residue (bright cracked plates or bubbles)
+2839,4064,14489,259,smaller,2.06,1.6,2.1,7,0.22,87,1.0,0,"hole, tear, split or missing strip"
+3825,4224,15568,226,smaller,2.05,3.3,1.0,2,0.2,84,1.0,0,"seen on raw layers, nothing"
+3836,4315,14714,264,larger,2.05,1.5,1.8,3,0.25,34,1.0,0,"seen on raw layers, nothing"
+4529,5026,15573,364,smaller,2.04,2.2,1.5,7,0.2,30,1.0,0,residue (bright cracked plates or bubbles)
+3884,4535,15043,288,smaller,2.01,2.0,1.9,2,0.4,100,1.0,0,"seen on raw layers, nothing"
+4274,3837,14534,176,smaller,2.0,2.7,1.4,3,-1.0,28,1.0,0,residue (bright cracked plates or bubbles)
+3455,5585,14802,482,smaller,2.0,1.6,1.7,3,1.01,50,1.0,0,outside the papyrus
+3851,5682,15993,464,larger,1.96,2.6,1.4,3,0.73,26,1.0,0,"seen on raw layers, nothing"
+4157,4024,14506,209,smaller,1.91,2.1,1.8,6,0.33,62,1.0,0,holes in an open weave
+4536,3730,14460,166,smaller,1.9,2.5,1.5,3,0.19,48,1.0,0,"hole, tear, split or missing strip"
+4254,4490,14834,269,smaller,1.9,1.3,2.3,7,0.31,96,1.0,0,residue (bright cracked plates or bubbles)
+2887,3183,14837,100,larger,1.88,1.8,2.7,2,0.81,99,1.0,0,"rim, crushed papyrus"
+4522,4026,14470,212,smaller,1.87,2.8,1.2,2,-1.0,22,1.0,0,residue (bright cracked plates or bubbles)
+3029,5543,16005,475,larger,1.87,1.4,2.0,2,0.84,99,1.0,0,residue (bright cracked plates or bubbles)
+4503,4369,15103,225,smaller,1.86,1.6,2.1,2,0.41,44,1.0,0,"no plates, no clear damage, alone: dropped"
+4561,3925,15067,154,smaller,1.83,2.2,1.2,7,0.19,44,1.0,0,KNOWN: rows page
+4613,5049,14872,379,smaller,1.82,1.4,2.2,9,0.44,56,1.0,0,residue (bright cracked plates or bubbles)
+3465,4136,14736,239,larger,1.8,2.4,1.4,3,0.67,96,1.0,0,"hole, tear, split or missing strip"
+3732,4409,15222,267,smaller,1.78,2.6,1.4,5,0.21,84,1.0,0,residue: bright smooth layer behind the known row
+4337,3759,15663,135,smaller,1.77,1.9,1.5,4,0.21,19,1.0,0,"seen on raw layers, nothing"
+4205,4328,14463,264,smaller,1.77,1.6,2.5,3,0.28,74,1.0,0,"hole, tear, split or missing strip"
+2856,4707,15659,313,larger,1.74,1.8,1.4,2,0.22,87,1.0,0,"seen on raw layers, nothing"
+4029,4471,15122,268,smaller,1.7,1.6,1.6,7,0.18,90,1.0,0,residue: bright smooth layer behind the known row
+4430,3647,14319,159,smaller,1.68,1.2,1.9,3,0.21,16,1.0,0,"second look 19:30Z on its own followed surface: real cracked plates in two bands (x 4395 to 4470, z 14335 to 14395), but they start at a foamy lump (x 4465 to 4505, z 14365 to 14420). Neighbours at x 4190 (one tiny crack net), 4640 and 4830 show no plates and are plain blobs. Leans to residue, not counted"
+4503,5240,15835,397,smaller,1.66,2.3,1.2,4,0.24,34,1.0,0,"seen on raw layers, nothing"
+3967,3680,15868,159,larger,1.65,2.3,1.3,2,0.36,48,1.0,0,"seen on raw layers, nothing"
+4379,4274,14632,237,larger,1.65,1.7,1.7,4,0.72,72,1.0,0,"seen on raw layers, nothing"
+4187,4345,14415,269,larger,1.63,1.5,1.9,3,0.19,0,1.0,0,"hole, tear, split or missing strip"
+4382,5729,15129,485,larger,1.63,2.6,1.2,2,-1.0,10,1.0,0,"rim, crushed papyrus"
+3812,4657,15962,316,smaller,1.62,1.4,1.6,4,0.21,6,1.0,0,"hole, tear, split or missing strip"
+3032,3862,14274,220,larger,1.62,1.8,1.2,2,0.6,98,1.0,0,residue (bright cracked plates or bubbles)
+2992,5103,14806,428,smaller,1.6,1.3,2.4,4,0.21,91,1.0,0,"seen on raw layers, nothing"
+2866,5105,15665,416,larger,1.6,1.9,1.5,2,0.45,90,1.0,0,residue (bright cracked plates or bubbles)
+3653,4251,14708,257,smaller,1.59,1.8,1.4,6,0.23,100,1.0,0,"hole, tear, split or missing strip"
+2917,3194,14819,100,smaller,1.58,1.5,2.4,3,0.95,98,1.0,0,"rim, crushed papyrus"
+4377,4392,15170,232,smaller,1.54,1.1,2.3,4,0.2,10,1.0,0,"disturbed weave with small holes, no plates"
+3863,5471,15549,438,smaller,1.53,1.2,2.3,2,0.35,34,1.0,0,residue (bright cracked plates or bubbles)
+2983,4876,14572,396,larger,1.52,1.6,2.0,6,0.93,14,1.0,0,residue (bright cracked plates or bubbles)
+3498,5485,15185,454,smaller,1.51,3.3,1.1,2,0.67,97,1.0,0,"NEW CANDIDATE, cracked plates along every stroke: see far_row"
+3632,5136,14300,415,smaller,1.49,1.5,2.2,4,0.63,78,1.0,0,"hole, tear, split or missing strip"
+4527,5325,15558,419,larger,1.49,2.7,0.9,2,0.22,2,1.0,0,"hole, tear, split or missing strip"
+3705,5491,14687,460,larger,1.46,1.2,1.7,3,0.64,36,1.0,0,"no plates, no clear damage, alone: dropped"
+4573,4365,14555,250,smaller,1.45,1.6,1.4,2,0.23,54,1.0,0,"seen on raw layers, nothing"
+4533,5321,15132,423,larger,1.44,2.0,1.3,2,0.25,94,1.0,0,"hole, tear, split or missing strip"
+4409,3795,16026,166,smaller,1.39,1.5,1.3,3,0.19,5,1.0,0,"hole, tear, split or missing strip"
+4572,3679,14477,155,smaller,1.38,2.2,1.3,3,0.21,9,1.0,0,"hole, tear, split or missing strip"
+2832,5026,14825,423,smaller,1.38,1.3,2.2,4,0.2,97,1.0,0,"seen on raw layers, nothing"
+3808,3631,14916,138,smaller,1.35,1.0,1.9,2,-1.0,24,1.0,0,residue (bright cracked plates or bubbles)
+4334,3769,15954,160,smaller,1.34,1.1,2.6,3,0.21,22,1.0,0,"seen on raw layers, nothing"
+3905,4777,14467,346,larger,1.34,1.1,2.1,3,0.21,100,1.0,0,"hole, tear, split or missing strip"
+4376,4767,14699,318,larger,1.29,1.0,2.3,4,0.25,0,1.0,0,residue (bright cracked plates or bubbles)
+3675,5176,14417,422,larger,1.29,0.9,2.3,2,0.71,30,1.0,0,residue (bright cracked plates or bubbles)
+4563,3631,14277,145,smaller,1.26,1.6,1.6,2,-1.0,72,1.0,0,"hole, tear, split or missing strip"
+4186,4965,14312,374,smaller,1.26,1.2,1.8,14,0.26,100,1.0,0,residue (bright cracked plates or bubbles)
+3494,4966,15109,370,larger,1.26,1.2,1.5,3,0.71,94,1.0,0,"seen on raw layers, nothing"
+4522,4308,14840,227,smaller,1.25,1.2,1.6,2,-1.0,55,1.0,0,"no plates, no clear damage, alone: dropped"
+4043,5635,15922,454,larger,1.25,1.5,1.5,3,0.2,99,1.0,0,"MARK 3 of the far-side sheet: bar with a stroke up, cracked plates at both ends, open"
+3505,3864,15276,168,smaller,1.23,1.9,1.4,4,-1.0,73,1.0,0,"hole, tear, split or missing strip"
+3615,4298,15615,249,larger,1.23,1.3,1.5,2,0.31,74,1.0,0,"seen on raw layers, nothing"
+3021,3857,14875,210,smaller,1.22,1.2,2.2,2,0.29,97,1.0,0,"hole, tear, split or missing strip"
+3779,4506,14626,297,smaller,1.22,1.5,1.3,3,0.21,89,1.0,0,"hole, tear, split or missing strip"
+4568,5086,15861,369,smaller,1.22,1.3,1.3,3,0.25,69,1.0,0,"hole, tear, split or missing strip"
+3084,4904,15104,380,larger,1.21,1.1,1.8,3,0.54,72,1.0,0,"hole, tear, split or missing strip"
+4067,3830,14999,152,smaller,1.18,2.3,0.7,4,-1.0,18,1.0,0,"hole, tear, split or missing strip"
+4615,4471,14855,253,smaller,1.18,1.4,1.8,2,0.63,8,1.0,0,residue (bright cracked plates or bubbles)
+3817,4747,16049,327,smaller,1.18,2.0,0.9,4,0.19,78,1.0,0,"seen on raw layers, nothing"
+4260,4432,14676,267,smaller,1.17,1.2,1.7,7,0.31,84,1.0,0,"hole, tear, split or missing strip"
+3962,3717,14843,146,smaller,1.16,0.9,1.7,3,-1.0,26,1.0,0,"hole, tear, split or missing strip"
+4449,5160,15947,374,smaller,1.16,2.2,1.4,2,0.38,96,1.0,0,"seen on raw layers, nothing"
+4488,4224,14899,213,smaller,1.15,1.5,1.2,3,-1.0,66,1.0,0,"no plates, no clear damage, alone: dropped"
+3109,5126,15732,410,larger,1.15,2.3,1.0,2,0.22,12,1.0,0,"no plates, no clear damage, alone: dropped"
+2849,4805,15073,375,larger,1.14,0.8,1.9,2,0.2,64,1.0,0,residue (bright cracked plates or bubbles)
+4601,5172,16021,375,larger,1.14,1.4,1.1,3,0.47,100,1.0,0,"seen on raw layers, nothing"
+3501,4399,15059,276,smaller,1.13,1.5,1.1,3,0.24,95,1.0,0,"hole, tear, split or missing strip"
+4497,4345,14817,234,smaller,1.12,1.8,0.8,2,0.19,40,1.0,0,"no plates, no clear damage, alone: dropped"
+4313,4276,15473,210,smaller,1.1,0.9,1.8,3,0.25,47,1.0,0,"hole, tear, split or missing strip"
+3280,4586,14326,341,larger,1.1,1.0,1.6,2,0.27,96,1.0,0,"hole, tear, split or missing strip"
+4037,4881,14489,366,larger,1.1,1.2,1.5,2,0.46,100,1.0,0,residue (bright cracked plates or bubbles)
+3709,3529,15523,122,smaller,1.09,1.8,1.1,2,-1.0,52,1.0,0,"hole, tear, split or missing strip"
+4355,3703,16086,153,smaller,1.09,1.8,0.9,3,0.2,72,1.0,0,"hole, tear, split or missing strip"
+4593,3819,15975,163,smaller,1.09,0.9,1.6,2,-1.0,53,1.0,0,"hole, tear, split or missing strip"
+4226,4175,14333,247,smaller,1.09,1.4,1.5,3,0.19,91,1.0,0,residue (bright cracked plates or bubbles)
+3524,5243,14398,440,smaller,1.09,1.3,1.4,4,0.46,60,1.0,0,"hole, tear, split or missing strip"
+3549,5285,15628,417,larger,1.09,2.1,0.9,2,0.29,41,1.0,0,"no plates, no clear damage, alone: dropped"
+4376,4355,15517,225,smaller,1.08,1.8,0.9,3,0.2,99,1.0,0,"hole, tear, split or missing strip"
+3355,4570,15044,313,smaller,1.08,0.9,1.6,10,0.44,73,1.0,0,residue (bright cracked plates or bubbles)
+3683,4552,14323,314,larger,1.08,1.1,1.6,2,0.51,39,1.0,0,"hole, tear, split or missing strip"
+4442,4258,15126,210,smaller,1.07,1.1,1.7,4,0.19,76,1.0,0,"hole, tear, split or missing strip"
+2895,4220,14844,275,smaller,1.07,1.2,1.8,3,0.29,40,1.0,0,"hole, tear, split or missing strip"
+3319,4226,15460,251,larger,1.07,1.6,1.0,3,0.45,92,1.0,0,residue (bright cracked plates or bubbles)
+4600,5554,15920,449,larger,1.07,1.4,1.1,2,0.34,94,1.0,0,"no plates, no clear damage, alone: dropped"
+3551,4675,15964,330,larger,1.06,0.8,1.7,4,0.32,14,1.0,0,"hole, tear, split or missing strip"
+4187,4241,15184,214,smaller,1.05,0.8,1.9,3,-1.0,16,1.0,0,"no plates, no clear damage, alone: dropped"
+4609,4595,14907,268,larger,1.05,1.3,1.6,7,0.46,44,1.0,0,"hole, tear, split or missing strip"
+4525,5145,14928,389,larger,1.05,1.1,2.1,4,0.36,96,1.0,0,"hole, tear, split or missing strip"
+3455,4071,14302,249,smaller,1.03,1.3,1.1,4,0.27,86,1.0,0,"hole, tear, split or missing strip"
+4039,3682,14929,134,smaller,1.02,1.4,1.6,2,-1.0,56,1.0,0,"hole, tear, split or missing strip"
+4350,4323,15106,225,larger,1.02,1.0,1.5,2,0.3,64,1.0,0,"hole, tear, split or missing strip"
+4533,4051,15150,169,smaller,1.01,1.3,1.6,2,-1.0,41,1.0,0,KNOWN: rows page

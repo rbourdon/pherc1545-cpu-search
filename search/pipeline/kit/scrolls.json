@@ -1,0 +1,139 @@
+{
+ "PHerc0125": {
+  "scroll": "PHerc0125",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc0175A": {
+  "scroll": "PHerc0175A",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175A/volumes/20250521115057-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175A/representations/predictions/surfaces/20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175A/representations/predictions/surfaces/20250521115057-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0175B": {
+  "scroll": "PHerc0175B",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175B/volumes/20250521125822-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175B/representations/predictions/surfaces/20250521125822-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175B/representations/predictions/surfaces/20250521125822-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0191": {
+  "scroll": "PHerc0191",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0191/representations/predictions/surfaces/20250821151635-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0191/representations/predictions/surfaces/20250821151635-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc0257": {
+  "scroll": "PHerc0257",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0257/representations/predictions/surfaces/20250821151750-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0257/representations/predictions/surfaces/20250821151750-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc0268": {
+  "scroll": "PHerc0268",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0268/representations/predictions/surfaces/20251110183117-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0268/representations/predictions/surfaces/20251110183117-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0483A": {
+  "scroll": "PHerc0483A",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483A/volumes/20250521140913-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483A/representations/predictions/surfaces/20250521140913-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483A/representations/predictions/surfaces/20250521140913-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0483B": {
+  "scroll": "PHerc0483B",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483B/volumes/20251124083638-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483B/representations/predictions/surfaces/20251124083638-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483B/representations/predictions/surfaces/20251124083638-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0490A": {
+  "scroll": "PHerc0490A",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490A/volumes/20250521151210-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490A/representations/predictions/surfaces/20250521151210-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490A/representations/predictions/surfaces/20250521151210-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0490B": {
+  "scroll": "PHerc0490B",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490B/volumes/20250521151215-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490B/representations/predictions/surfaces/20250521151215-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0490B/representations/predictions/surfaces/20250521151215-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0800": {
+  "scroll": "PHerc0800",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc0813": {
+  "scroll": "PHerc0813",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0813/representations/predictions/surfaces/20250821151723-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0813/representations/predictions/surfaces/20250821151723-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc0826": {
+  "scroll": "PHerc0826",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0826/representations/predictions/surfaces/20250821151701-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0826/representations/predictions/surfaces/20250821151701-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc1203": {
+  "scroll": "PHerc1203",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20250820131727-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20250820131727-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc1218": {
+  "scroll": "PHerc1218",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1218/representations/predictions/surfaces/20250521120456-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1218/representations/predictions/surfaces/20250521120456-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 8.64
+ },
+ "PHerc1545": {
+  "scroll": "PHerc1545",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1545/volumes/20250821151648-9.362um-1.2m-113keV-masked.zarr",
+  "render_level": 0,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+  "um_per_px": 9.362
+ },
+ "PHerc1203_2um": {
+  "scroll": "PHerc1203",
+  "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20260319130212-2.403um-0.2m-77keV-masked.zarr",
+  "render_level": 2,
+  "surface": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20260319130212-surface-20260413222639-surface-m7-L2-th0.2.zarr",
+  "normals": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20260319130212-surface-20260413222639-surface-m7-L2-th0.2.normal-grids",
+  "um_per_px": 9.612,
+  "note": "2.403 um scan; surface map and normal grids are on pyramid level 2 (9.6 um), and patches are rendered from level 2 of the 2.4 um volume"
+ }
+}

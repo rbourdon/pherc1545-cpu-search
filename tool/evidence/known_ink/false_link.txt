@@ -1,0 +1,3 @@
+published  reader-v4 at the link: mean 0.37, highest 0.44
+rebuilt    reader-v4 at the link: mean 0.53, highest 0.62
+sharper    reader-v4 at the link: mean 0.32, highest 0.36

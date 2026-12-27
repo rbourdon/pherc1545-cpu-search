@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "page_z13600",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   3480.0,
+   3120.598388671875,
+   12900.0
+  ],
+  [
+   5624.0,
+   3995.515380859375,
+   15108.0
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "the whole page on one surface, rows 1 to 5; every figure uses it"
+}

@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "lower_fitted_1",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4800.0,
+   3546.41357421875,
+   13240.0
+  ],
+  [
+   5434.935546875,
+   3933.869140625,
+   13834.9560546875
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "lower sheet of the four-line page",
+ "note": "line -1, smooth surface fitted through four fresh traces"
+}

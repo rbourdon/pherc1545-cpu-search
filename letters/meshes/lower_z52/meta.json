@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "lower_z52",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4585.734375,
+   3580.867919921875,
+   13073.806640625
+  ],
+  [
+   6111.85546875,
+   4116.5029296875,
+   14517.8310546875
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "lower sheet of the four-line page",
+ "note": "line -1; lies 6 to 14 voxels off the sheet under half of the mark, its answers are void"
+}

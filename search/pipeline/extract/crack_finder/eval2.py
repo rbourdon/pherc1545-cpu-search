@@ -1,0 +1,6 @@
+"""Fair test on the alpha/upsilon patch: the 0.56 mm window score at stroke points of the two letters against the same size windows elsewhere, every depth pooled."""
+import sys; sys.path.insert(0,"/tmp/vc/crack"); M=sys.argv[1]; sys.argv=["eval.py",M]; from eval import *
+W="/tmp/vc/spots/PHerc1545_s001_z11306_y3329_x2238_755_1905_9/"; U=np.load(W+"stack.npy"); I=1/(1+np.exp(-np.load(W+"argus3_0_00_written.npy").astype("f4"))); s=cv2.resize(I,(350,350),interpolation=cv2.INTER_AREA); ok=cv2.erode(cv2.resize((U[15]>30).astype("f4"),(350,350),interpolation=cv2.INTER_AREA),np.ones((15,15)))>.9
+L=np.zeros((350,350),bool); L[100:200,85:260]=True; ink=(s>.6)&L&ok; far=(cv2.dilate((L&(s>.4)).astype(np.uint8),np.ones((25,25),np.uint8))==0)&ok
+V={z:cv2.blur(big(U,z),(15,15)) for z in(6,9,12,15,18,21,24)}; B=np.max(list(V.values()),0)
+print(M,"letters vs elsewhere AUC",round(stats.mannwhitneyu(B[ink][::7],B[far][::7]).statistic/len(B[ink][::7])/len(B[far][::7]),3),"per depth",{z:round(stats.mannwhitneyu(v[ink][::7],v[far][::7]).statistic/len(v[ink][::7])/len(v[far][::7]),2) for z,v in V.items()},"share of far area above the letters' median",round(float((B[far]>np.median(B[ink])).mean()),3)); np.save(f"/tmp/vc/crack/au_{M}.npy",np.max([big(U,z) for z in(9,12,15,18)],0))

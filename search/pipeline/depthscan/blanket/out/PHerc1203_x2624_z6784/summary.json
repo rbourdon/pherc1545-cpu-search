@@ -1,0 +1,27 @@
+{
+ "tile": "PHerc1203_x2624_z6784",
+ "scroll": "PHerc1203",
+ "levels": 309,
+ "read": 309,
+ "layer_cm2": 603,
+ "papyrus_cm2": 241,
+ "hits": 173,
+ "hits_per_100_levels": 56.0,
+ "other_way": 0.023,
+ "rows": [
+  {
+   "marks": 3,
+   "face": "larger",
+   "level": 235,
+   "z": [
+    6888,
+    7054
+   ],
+   "along": [
+    2723,
+    3591,
+    3781
+   ]
+  }
+ ]
+}

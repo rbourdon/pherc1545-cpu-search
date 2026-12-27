@@ -1,0 +1,55 @@
+{
+ "tile": "PHerc1218_x2880_z12544",
+ "scroll": "PHerc1218",
+ "levels": 372,
+ "read": 346,
+ "layer_cm2": 786,
+ "papyrus_cm2": 314,
+ "hits": 115,
+ "hits_per_100_levels": 33.2,
+ "other_way": 0.003,
+ "rows": [
+  {
+   "marks": 3,
+   "face": "smaller",
+   "level": 198,
+   "z": [
+    13315,
+    13599
+   ],
+   "along": [
+    3763,
+    3767,
+    4453
+   ]
+  },
+  {
+   "marks": 3,
+   "face": "larger",
+   "level": 236,
+   "z": [
+    13824,
+    14047
+   ],
+   "along": [
+    4061,
+    4302,
+    4450
+   ]
+  },
+  {
+   "marks": 3,
+   "face": "larger",
+   "level": 260,
+   "z": [
+    12655,
+    12935
+   ],
+   "along": [
+    4034,
+    4250,
+    4344
+   ]
+  }
+ ]
+}

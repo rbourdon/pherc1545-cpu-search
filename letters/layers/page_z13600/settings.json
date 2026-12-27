@@ -1,0 +1,15 @@
+{
+ "what": "Page at z 13600 of PHerc1545, reconstructed again from the public X-ray frames (projections 20250720045926) with the measured geometry of the turntable, only at the points of these layers",
+ "made_with": "tool/ (rebuild tool of this entry)",
+ "mesh": "meshes/page_z13600",
+ "row0": 56,
+ "col0": 144,
+ "pixels_per_node": 8,
+ "layers": 17,
+ "middle_layer": 8,
+ "layer_step_voxels": 1,
+ "low_index": "in",
+ "note": "00.tif is 8 voxels inside the papyrus, 08.tif lies on the mesh, 16.tif is 8 voxels out on the reader's side. Grey values are fitted to those of the published scan so that ink readers trained on it can be used.",
+ "voxel_um": 9.362,
+ "licence": "CC BY-NC 4.0, derived from the PHerc1545 data of the Vesuvius Challenge"
+}

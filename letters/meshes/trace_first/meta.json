@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "trace_first",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   2320.0,
+   2446.235595703125,
+   12780.0
+  ],
+  [
+   5888.0,
+   3986.35205078125,
+   14876.0
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "median of nine traces; first surface for rows 1 to 4"
+}

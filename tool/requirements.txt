@@ -1,0 +1,7 @@
+h5py==3.16.0
+imagecodecs==2026.11.11
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+scipy==1.18.1
+tifffile==2026.12.12
+urllib3==2.8.1

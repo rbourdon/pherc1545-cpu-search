@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "lower_M1trace",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4953.544921875,
+   3892.991455078125,
+   14476.5693359375
+  ],
+  [
+   6203.21875,
+   4334.9375,
+   15899.2197265625
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "lower sheet of the four-line page",
+ "note": "line 2"
+}

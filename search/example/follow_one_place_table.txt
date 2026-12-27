@@ -1,0 +1,11 @@
+x 4005 y 3405 z 13357  1.4 mm2  cracks -6:0.7 -3:2.4 +0:1.8 +3:0.9 +6:1.1  beats 87.6 % of 266  back over .5 on 10 %
+x 4275 y 3539 z 13527  1.2 mm2  cracks -6:1.4 -3:2.1 +0:1.1 +3:1.3 +6:2.3  beats 80.2 % of 192  back over .5 on 2 %
+x 4008 y 3323 z 13653  1.3 mm2  cracks -6:0.8 -3:0.6 +0:0.7 +3:1.1 +6:0.8  beats 20.7 % of 295  back over .5 on 19 %
+x 4393 y 3592 z 13710  0.9 mm2  cracks -6:0.6 -3:0.6 +0:0.5 +3:1.0 +6:0.5  beats 34.3 % of 603  back over .5 on 0 %
+x 4041 y 3327 z 13846  4.0 mm2  cracks -6:0.7 -3:0.6 +0:0.7 +3:0.8 +6:0.4  no room to compare  back over .5 on 9 %
+x 4635 y 3699 z 13907  1.1 mm2  cracks -6:1.6 -3:1.0 +0:0.6 +3:0.4 +6:1.1  beats 26.3 % of 410  back over .5 on 0 %
+x 4385 y 3495 z 14034  1.3 mm2  cracks -6:1.1 -3:0.6 +0:0.3 +3:0.7 +6:1.1  beats 5.3 % of 337  back over .5 on 0 %
+x 4755 y 3717 z 14188  2.5 mm2  cracks -6:0.6 -3:1.1 +0:1.2 +3:0.6 +6:0.9  beats 29.7 % of 64  back over .5 on 9 %
+x 5230 y 3927 z 14472  1.2 mm2  cracks -6:0.9 -3:1.1 +0:1.1 +3:2.1 +6:2.1  beats 82.9 % of 374  back over .5 on 0 %
+x 5073 y 3851 z 14521  2.0 mm2  cracks -6:2.1 -3:1.5 +0:1.7 +3:1.8 +6:1.4  beats 70.1 % of 97  back over .5 on 1 %
+x 4540 y 3638 z 14638  0.8 mm2  cracks -6:1.3 -3:1.1 +0:4.1 +3:2.2 +6:0.8  beats 99.8 % of 550  back over .5 on 0 %

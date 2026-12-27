@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "trace_row4",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4952.78369140625,
+   3770.97021484375,
+   14210.22265625
+  ],
+  [
+   5595.75341796875,
+   3999.842041015625,
+   14673.654296875
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "row 4 on the front of the sheet, where trace_first and trace_B slip onto the sheet behind"
+}

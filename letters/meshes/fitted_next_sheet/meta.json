@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "fitted_next_sheet",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4227.0,
+   3584.771240234375,
+   14223.0
+  ],
+  [
+   4956.91162109375,
+   3991.469482421875,
+   14742.71484375
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "page at z 13600",
+ "note": "the next sheet behind, smooth surface fitted through three fresh traces, one false shape"
+}

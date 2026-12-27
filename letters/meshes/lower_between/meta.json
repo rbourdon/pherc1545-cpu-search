@@ -1,0 +1,26 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "lower_between",
+ "scale": [
+  0.125,
+  0.125
+ ],
+ "bbox": [
+  [
+   4298.64990234375,
+   3730.968017578125,
+   14479.767578125
+  ],
+  [
+   6215.86181640625,
+   4262.900390625,
+   15902.001953125
+  ]
+ ],
+ "scroll": "PHerc1545",
+ "volume": "20250821151648",
+ "voxel_um": 9.362,
+ "page": "lower sheet of the four-line page",
+ "note": "line 3; lies 2.5 to 13 voxels off the sheet at two marks, whose answers are void"
+}

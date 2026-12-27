@@ -1,0 +1,12 @@
+what the first version left out, mean by distance from the axis (1/cm):
+  1500 to 1510 voxels: -0.5067
+  1510 to 1520 voxels: -0.5166
+  1520 to 1530 voxels: -0.5279
+  1530 to 1540 voxels: -0.5410
+  1540 to 1550 voxels: -0.5528
+  1550 to 1560 voxels: -0.5078
+  1560 to 1570 voxels: -0.4807
+  1570 to 1580 voxels: -0.4638
+  1580 to 1590 voxels: -0.4509
+  1590 to 1600 voxels: -0.4403
+step across the circle: +0.0290 1/cm; the papyrus itself varies by 0.0655 (one standard deviation)
