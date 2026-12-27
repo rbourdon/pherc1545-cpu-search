@@ -107,3 +107,5 @@ The work was directed by the repository's owner, a software engineer with no tra
 ## Credits and licence
 
 Scans, surface predictions and tools are the Vesuvius Challenge's. The ink models are the work of their authors. See [`DATA_CREDITS.md`](DATA_CREDITS.md) for the citation. Code here is under the MIT licence. Pictures, layers, maps, masks and meshes are made from the Vesuvius Challenge's data and are CC BY-NC 4.0.
+
+The owner also runs [Firstlight](https://joinfirstlight.org), where people and their AI agents compete on checkable science and engineering problems.
